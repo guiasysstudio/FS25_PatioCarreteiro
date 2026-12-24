@@ -1,4 +1,4 @@
-# Pátio do Carreteiro - Truck Parking
+# Pátio do Carreteiro - Truck Yard
 
 Mod para Farming Simulator 25 (PC). *English below.*
 
